@@ -79,10 +79,6 @@ The feedback network allows the output voltage to be adjusted using a potentiome
 - Thermal validation: Pending
 - Physical prototype testing: Pending
 
-## Original Design
-
-Based on the open-source [LM2596 Adjustable Regulator PCB](https://github.com/egekabasakal/LM2596-Adjustable-Regulator-PCB) developed by egekabasakal.
-
 ## License
 
 This project is distributed under the MIT License. See the LICENSE file for details.
